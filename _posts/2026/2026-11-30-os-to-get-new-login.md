@@ -25,7 +25,7 @@ tags:
 
 **Update: The [timeline has been announced](https://lists.opensuse.org/archives/list/project@lists.opensuse.org/thread/WMRL777DYHFHSNYB6ZSJWAJVYTS7ULYM/). on Dec. 6, the old identity system and self-service portal will be frozen, with no account changes or new registrations possible, and services will switch to SUSEID authentication between Dec. 6 and 11, with possible temporary outages or limited login functionality. A new registration page in SUSEID becomes available on Dec. 8; also note that multi-factor authentication is mandatory for accounts affected by the customer/community database merge, while community-only accounts will be required to set it up at a later date.**
 
-The [openSUSE Project](https://www.opensuse.org/) is getting a single login. Over the coming weeks, the community's services will switch from a mix of old login systems to [SUSEID](https://www.suse.com/blog/the-login-screen-is-where-sovereignty-gets-real/), the unified identity platform that [SUSE](https://www.suse.com/) already uses for its staff and customers. 
+The [openSUSE Project](https://www.opensuse.org/) is getting a single login. Over the coming weeks, the community's services will switch from its current login systems to [SUSEID](https://www.suse.com/blog/the-login-screen-is-where-sovereignty-gets-real/), the unified identity platform that [SUSE](https://www.suse.com/) already uses for its staff and customers. 
 
 Single sign-on and multi-factor authentication, including passkeys, will arrive with it. Most people won't need to do anything: existing usernames and passwords will keep working.
 
