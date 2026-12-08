@@ -28,7 +28,7 @@ tags:
 
 ---
 
-The [openSUSE Project](https://www.opensuse.org/) is pleased to announce that the openSUSE Americas Summit will take place April 29 - 30, 2027, at the [Center for Technological Sciences (CCT)](https://www.udesc.br/cct) of the [State University of Santa Catarina (Udesc)](https://en.udesc.br/) in Joinville, Brazil.
+The [openSUSE Project](https://www.opensuse.org/) is pleased to announce that the [openSUSE Americas Summit](https://events.opensuse.org/conferences/oSAMS27) will take place April 29 - 30, 2027, at the [Center for Technological Sciences (CCT)](https://www.udesc.br/cct) of the [State University of Santa Catarina (Udesc)](https://en.udesc.br/) in Joinville, Brazil.
 
 The [university published their announcement](https://www.udesc.br/noticia/udesc_joinville_sedia_congresso_internacional_sobre_tecnologias_de_codigo_aberto_em_2027) on Dec. 2.
 
