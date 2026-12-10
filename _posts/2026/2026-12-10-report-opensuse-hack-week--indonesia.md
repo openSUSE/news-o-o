@@ -1,6 +1,6 @@
 ---
 author: openSUSE Indonesia Community
-date: 2026-12-10 08:00:00+07:00
+date: 2026-12-10 10:54:00+07:00
 layout: post
 license: CC-BY-SA-3.0
 title: Bringing Hack Week 26 to Indonesian Campuses and Testing Desktop Accessibility
