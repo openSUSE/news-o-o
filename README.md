@@ -52,17 +52,25 @@ Before publishing, you can preview the post at <https://news-o-o-preview.netlify
 
 ```bash
 sudo zypper in ruby-devel 'rubygem(bundler)' gcc-c++ make
-rm -f Gemfile.lock # on dev machine, don't push local changes to this file!
-bundle install --path vendor/bundle
+bundle config set --local path 'vendor/bundle'
+bundle install
 bundle exec jekyll build
 ```
 
 Resulting site will be in `_site` directory.
 
+If you prefer Docker (matching CI in `.github/workflows/jekyll.yml`), run:
+
+```bash
+docker run --rm -v "$(pwd):/srv/jekyll" -v "$(pwd)/_site:/srv/jekyll/_site" \
+  jekyll/builder:4.4.1 /bin/bash -c "bundle install && bundle exec jekyll build --future"
+```
+
 ## How to serve locally?
 
 ```bash
-bundle install --path vendor/bundle
+bundle config set --local path 'vendor/bundle'
+bundle install
 bundle exec jekyll serve
 ```
 
