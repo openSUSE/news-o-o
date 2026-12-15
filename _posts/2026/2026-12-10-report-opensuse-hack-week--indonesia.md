@@ -34,7 +34,7 @@ Turnout across the four campuses showed how eager students are to learn when we 
 
 At PLAI BMD, the lecturer Mabrur Roh Bintang Jaya about starting a campus Linux Study Club grew into a five-day series covering open-source contributions, Weblate localization, containerization, and Kubernetes. Over at UTDI and UIN Sunan Kalijaga, students explored openSUSE Leap 16.1, tested workflows, and earned their first openSUSE Kudos badges.
 
-<p>The sessions featured:
+The sessions featured:
 * <em>How to Start Contributing to Open Source and Join Hack Week</em> by Siska Iskandar (Marketing at openSUSE and GEDSI at BlankOn)
 * <em>Hands-On Project Translation in Weblate</em> by Sendy Aditya Suryana (Senior Software Engineer, openSUSE Project Member and BlankOn Linux contributor)
 * <em>Introduction to Containerization</em> by Aayaan Mateen (Community Lead at FOSSLA &amp; DevOps Consultant at Digital Aultis)
@@ -43,7 +43,6 @@ At PLAI BMD, the lecturer Mabrur Roh Bintang Jaya about starting a campus Linux 
 * <em>From 2 Hours to 2 Minutes, A real-world ETL acceleration story</em> by Yurio Windiatmoko S.Si, M.Kom. (Lecturer at Politeknik Artificial Intelligence (AI) Budi Mulia Dua)
 * <em>Dari Kontainer ke Kubernetes</em> by Heri Muhrial, S.Kom., M.Kom (Lecturer at Politeknik Artificial Intelligence (AI) Budi Mulia Dua)
 * <em>My Journey as an Open Source Developer and how to contribute in the agentic era of Open Source</em> by Swastik Baranwal (TODO Group Ambassador).
-</p>
 
 ## What Participants Built and Shared
 
