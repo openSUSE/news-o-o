@@ -1,0 +1,8 @@
+# Netlify deploy previews (news-o-o-preview.netlify.app).
+# Production is built on jekyll.infra.opensuse.org and ignores this file.
+#
+# Run bundle install explicitly so the gems always match the Ruby from
+# .ruby-version instead of relying on stale binstubs in Netlify's build cache.
+[build]
+  command = "bundle install && bundle exec jekyll build --future"
+  publish = "_site"
