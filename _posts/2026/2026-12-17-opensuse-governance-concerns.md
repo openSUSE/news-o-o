@@ -5,6 +5,7 @@ layout: post
 image: /wp-content/uploads/2026/07/os.png
 license: CC-BY-SA-3.0
 title: 'openSUSE governance: who decides, and who delivers?'
+badge: Community Contribution
 categories:
 - Announcements
 - openSUSE
