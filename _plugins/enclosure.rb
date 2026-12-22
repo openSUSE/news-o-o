@@ -1,4 +1,5 @@
 require 'net/http'
+require 'shellwords'
 
 module Jekyll
   class EnclosureTag < Liquid::Tag
@@ -10,21 +11,24 @@ module Jekyll
     
     def render(context)
       path = Liquid::Template.parse(@text).render(context).strip
-      if path
-        site = context.registers[:site]
-        size=0
-        type=''
-        if path.start_with?('http')
-          response = http.request_head(path)
-          size = response['content-length']
-          type = response['content-type']
-        else
-          size = File.size(Dir.pwd + path)
-          type = `file --mime-type -b #{Dir.pwd + path}`.gsub(/\n/,"")
-          path = site.config["url"] + site.baseurl + path
-        end
-        "<enclosure url=\"#{path}\" length=\"#{size}\" type=\"#{type}\" />"
+      return '' if path.empty?
+
+      site = context.registers[:site]
+      size = 0
+      type = ''
+      if path.start_with?('http')
+        response = http.request_head(path)
+        size = response['content-length']
+        type = response['content-type']
+      else
+        local_path = File.join(Dir.pwd, path)
+        return '' unless File.file?(local_path)
+
+        size = File.size(local_path)
+        type = `file --mime-type -b #{Shellwords.escape(local_path)}`.chomp
+        path = "#{site.config['url']}#{site.baseurl}#{path}"
       end
+      "<enclosure url=\"#{path}\" length=\"#{size}\" type=\"#{type}\" />"
     end
   end
 end

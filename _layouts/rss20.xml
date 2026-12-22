@@ -1,13 +1,16 @@
 ---
 ---
+{%- assign feed_posts = page.posts | default: site.posts -%}
+{%- assign feed_self = page.feed_url | default: '' -%}
+{%- if feed_self == '' -%}{%- assign feed_self = site.url | append: '/feed.xml' -%}{%- endif -%}
 <?xml version="1.0"?>
 <rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>{{ site.title }}</title>
-    <link>{{ site.url }}</link>
-    <description>{{ site.description }}</description>
-    <atom:link href="{{ site.url }}/feed.xml" rel="self" type="application/rss+xml"/>
-{% for post in site.posts limit:10 %}
+    <title>{{ page.title | default: site.title | xml_escape }}</title>
+    <link>{{ page.feed_link | default: site.url }}</link>
+    <description>{{ page.description | default: site.description | xml_escape }}</description>
+    <atom:link href="{{ feed_self }}" rel="self" type="application/rss+xml"/>
+{% for post in feed_posts limit:10 %}
     <item>
       <guid>{{ site.url }}{{ post.url }}</guid>
       <title>{{ post.title | xml_escape }}</title>

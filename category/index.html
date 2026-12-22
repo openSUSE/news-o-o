@@ -12,6 +12,7 @@ permalink: /category/
         <a href="{{ site.url }}/category/{{ cat_name | slugify }}/">
           {{ cat_name }}
         </a>
+        (<a href="{{ site.url }}/category/{{ cat_name | slugify }}/feed.xml">RSS</a>)
       </li>
     {% endfor %}
   </ul>
